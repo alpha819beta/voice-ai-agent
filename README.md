@@ -16,6 +16,8 @@ A real-time voice chat application powered by local AI models. This project allo
 - [Ollama](https://ollama.ai/) - Run LLMs locally
 - [uv](https://github.com/astral-sh/uv) - Fast Python package installer and resolver
 
+  
+
 ## Installation
 
 ### 1. Install prerequisites with Homebrew
